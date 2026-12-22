@@ -1,18 +1,28 @@
-# Agent Skills · 中文技能集
+# 企业声明写作 · corporate-statement
 
-这里收录可以单独安装的 Agent 技能。每个目录都包含一份 `SKILL.md` 和它需要的配套材料。
+一个专写中文声明的 Agent Skill。给它一份草稿，或几句还没理顺的情况说明，它会把事情的来龙去脉、读者最关心的问题和已经确定的安排写成一份完整声明。
 
-| 技能 | 适用场景 | 示例 |
-| --- | --- | --- |
-| [企业声明写作](skills/corporate-statement/) · `corporate-statement` | 从要点起草或改写公开声明、致歉信、情况说明和品牌公开信 | [把有争议的决定讲清楚](skills/corporate-statement/references/decision.md) · [四种场景与改句对照](skills/corporate-statement/references/voices.md) |
+适用于企业决策说明、公开回应、致歉声明和品牌公开信。默认只给成稿，语气和篇幅随场合调整。
 
-## 企业声明写作
+## 安装
 
-把事情经过、读者最关心的问题和已经确定的安排交给 Agent。它会根据场合选择篇幅和语气，默认直接交一份成稿。需要正式分条、控制字数，或只改其中一段，都可以在请求里说明。
+用 [Skills CLI](https://github.com/vercel-labs/skills) 安装到你选择的 Agent。
 
-### 试写一份声明
+```sh
+npx skills add weitianbing92-ctrl/corporate-statement
+```
 
-以下是虚构的例子。
+也可以[下载 ZIP](https://github.com/weitianbing92-ctrl/corporate-statement/archive/refs/heads/main.zip)。解压后，把包含 [SKILL.md](SKILL.md) 的文件夹改名为 `corporate-statement`，整体放进所用工具的技能目录。保留 `references/`、`agents/` 和 `LICENSE`。技能本身不依赖脚本、密钥或外部服务。
+
+## 用法
+
+在 Codex 中用 `$corporate-statement` 调用。其他支持 [Agent Skills](https://agentskills.io/specification) 的工具按各自的方式调用即可。
+
+告诉它**谁在发声、发生了什么、哪些安排已经确定**。有特别在意的读者、语气、渠道或字数，也可以一并告诉它。
+
+## 示例
+
+以下场景为虚构。
 
 **给 Agent 的话**
 
@@ -32,17 +42,7 @@
 >
 > 江岚客运
 
-## 安装
-
-使用 [Skills CLI](https://github.com/vercel-labs/skills) 安装到所选 Agent。
-
-```sh
-npx skills add weitianbing92-ctrl/agent-skills --skill corporate-statement
-```
-
-也可以[下载仓库 ZIP](https://github.com/weitianbing92-ctrl/agent-skills/archive/refs/heads/main.zip)，解压后将 `skills/corporate-statement` 整个文件夹复制到支持 [Agent Skills](https://agentskills.io/specification) 的工具的技能目录。请保留 `references/`、`agents/` 和 `LICENSE`。这个技能本身不依赖脚本、密钥或外部服务。
-
-在 Codex 中可直接用 `$corporate-statement` 调用。其他工具请使用各自的技能调用方式。
+更多写作示例见[如何解释一项有争议的决定](references/decision.md)和[致歉、澄清、告别等场景的写法](references/voices.md)。
 
 ## 许可
 
