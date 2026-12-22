@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业声明写作"
+  short_description: "把事情经过和零散要点写成有理有据、真诚克制、有温度的中文声明"
+  default_prompt: "请用 $corporate-statement 根据我提供的情况写一份声明，有理有据，真诚克制，读起来有温度，直接给我成稿。"
